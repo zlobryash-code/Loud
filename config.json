@@ -1,0 +1,11 @@
+{
+  "api_key": "check",
+  "voice": "мужской",
+  "model": "medium",
+  "language": "ru",
+  "mic_id": null,
+  "brain_smart": true,
+  "active_monitor": 0,
+  "wx": 1360,
+  "wy": 219
+}

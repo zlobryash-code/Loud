@@ -1,0 +1,11 @@
+customtkinter>=5.2.2
+Pillow>=10.4.0
+faster-whisper
+edge-tts
+sounddevice
+soundfile
+numpy
+pynput
+keyboard
+pyautogui
+python-telegram-bot>=21.0
